@@ -167,6 +167,16 @@ button.btn{background:transparent;font:inherit;font-weight:600;cursor:pointer}
 .vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
 @media(max-width:900px){.vids{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.vids{grid-template-columns:1fr 1fr}}
+.social{display:flex;gap:12px;margin-top:22px}
+.social a{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);transition:.2s}
+.social a:hover{color:var(--accent);border-color:var(--accent)}
+.social svg{width:19px;height:19px}
+.cgrid.two{grid-template-columns:1fr 1fr;max-width:580px;margin-top:-18px}
+.citem.soc{display:flex;align-items:center;gap:14px;text-align:left}
+.sico{flex:none;width:42px;height:42px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.sico svg{width:20px;height:20px}
+.sico.li{background:#0a66c2}.sico.fb{background:#1877f2}
+@media(max-width:640px){.cgrid.two{grid-template-columns:1fr}}
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
@@ -224,6 +234,11 @@ button.btn{background:transparent;font:inherit;font-weight:600;cursor:pointer}
         <a class="btn ghost" href="#work">See my work</a>
         <a class="btn ghost" href="#contact">Contact me</a>
       </div>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/romeo-sarmiento-533332207" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.facebook.com/romeo.sarmiento.739" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></a>
+        <a href="mailto:sarmientoromeo748@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+      </div>
     </div>
     <div class="photo-card">
       <div class="ring"><img src="profile.jpg" alt="Romeo G. Sarmiento"></div>
@@ -258,6 +273,7 @@ button.btn{background:transparent;font:inherit;font-weight:600;cursor:pointer}
       <div><span>Education</span><b>BSIT, Pampanga State University</b></div>
       <div><span>Languages</span><b>English, Tagalog, Kapampangan</b></div>
       <div><span>Email</span><b>sarmientoromeo748@gmail.com</b></div>
+      <div><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/romeo-sarmiento-533332207" target="_blank" rel="noopener" style="color:#0f7a66">View profile &#8599;</a></b></div>
     </div>
   </div>
 </section>
@@ -549,6 +565,10 @@ button.btn{background:transparent;font:inherit;font-weight:600;cursor:pointer}
       <a class="citem" href="mailto:sarmientoromeo748@gmail.com"><small>Email</small><b>sarmientoromeo748@gmail.com</b></a>
       <a class="citem" href="tel:+639971014297"><small>Phone</small><b>+63 997 101 4297</b></a>
       <a class="citem" href="tel:+639637161295"><small>Alternate</small><b>+63 963 716 1295</b></a>
+    </div>
+    <div class="cgrid two">
+      <a class="citem soc" href="https://www.linkedin.com/in/romeo-sarmiento-533332207" target="_blank" rel="noopener"><span class="sico li"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span><span><small>LinkedIn</small><b>romeo-sarmiento</b></span></a>
+      <a class="citem soc" href="https://www.facebook.com/romeo.sarmiento.739" target="_blank" rel="noopener"><span class="sico fb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></span><span><small>Facebook</small><b>romeo.sarmiento.739</b></span></a>
     </div>
     <a class="btn primary" href="resume.pdf" download>&#8681; Download my Resume</a>
   </div>
