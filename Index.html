@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romeo G. Sarmiento | IT Engineer · Network & Systems</title>
+<meta name="description" content="Portfolio of Romeo G. Sarmiento, IT Engineer in Pampanga, Philippines: fiber optics, structured cabling, CCTV, IT support and custom inventory systems.">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#111a2e; --card:#16213a; --line:#24304d;
+  --text:#e6ebf5; --muted:#9aa7c2; --accent:#22c3a6; --accent2:#f5a524;
+  --light:#f5f7fb; --ink:#0f172a; --ink2:#475569;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--light);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{color:#fff;font-weight:700;letter-spacing:.3px}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:26px}
+.links a{color:var(--muted);font-size:.93rem;font-weight:500}
+.links a:hover{color:#fff}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+
+/* hero */
+.hero{background:radial-gradient(1000px 500px at 85% -10%,rgba(34,195,166,.18),transparent 60%),var(--bg);color:var(--text);padding:84px 0 92px}
+.hero .wrap{display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--accent);background:rgba(34,195,166,.1);border:1px solid rgba(34,195,166,.3);padding:5px 12px;border-radius:99px;margin-bottom:22px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(34,195,166,.2)}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.08;color:#fff;letter-spacing:-.5px}
+.role{font-size:1.25rem;color:var(--accent);font-weight:600;margin:12px 0 18px}
+.lead{color:var(--muted);font-size:1.07rem;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
+.btn.primary{background:var(--accent);color:#04211b}
+.btn.primary:hover{background:#3fd8bc}
+.btn.ghost{border:1px solid var(--line);color:#fff}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.photo-card{position:relative;justify-self:center}
+.photo-card .ring{width:300px;height:300px;border-radius:50%;padding:6px;background:conic-gradient(var(--accent),var(--accent2),var(--accent))}
+.photo-card img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:6px solid var(--bg)}
+.badge{position:absolute;background:var(--card);border:1px solid var(--line);color:#fff;border-radius:12px;padding:10px 14px;font-size:.82rem;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.badge b{display:block;color:var(--accent);font-size:1.05rem}
+.b1{left:-44px;bottom:26px}.b2{right:-44px;bottom:92px}
+
+/* stats */
+.stats{background:var(--bg2);color:#fff;border-top:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:26px 10px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:1.9rem;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.88rem}
+
+/* sections */
+section{padding:84px 0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:6px 0 14px;letter-spacing:-.3px}
+.sub{color:var(--ink2);max-width:640px;margin-bottom:40px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+.about-grid p{color:var(--ink2);margin-bottom:14px}
+.facts{background:#fff;border:1px solid #e3e8f1;border-radius:var(--r);padding:26px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed #e3e8f1;font-size:.94rem}
+.facts div:last-child{border:0}
+.facts span{color:var(--ink2)}
+.facts b{text-align:right}
+
+/* experience */
+.exp{background:#fff}
+.timeline{position:relative;margin-left:8px}
+.timeline:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:#e3e8f1}
+.job{position:relative;padding:0 0 34px 34px}
+.job:before{content:"";position:absolute;left:-6px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.job h3{font-size:1.12rem}
+.when{font-size:.85rem;color:var(--accent);font-weight:600;background:rgba(34,195,166,.1);padding:2px 10px;border-radius:99px;height:fit-content}
+.org{color:var(--ink2);font-size:.93rem;margin:2px 0 10px}
+.job ul{padding-left:18px;color:var(--ink2)}
+.job li{margin:4px 0}
+
+/* gallery */
+.work{background:var(--bg);color:var(--text)}
+.work .sub{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filters button{background:transparent;border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:99px;font:inherit;font-size:.9rem;cursor:pointer;transition:.2s}
+.filters button:hover{color:#fff;border-color:#3a4a6e}
+.filters button.on{background:var(--accent);border-color:var(--accent);color:#04211b;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:12px;cursor:zoom-in;background:var(--card)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.06)}
+.tile figcaption{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;font-size:.82rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:.25s}
+.tile:hover figcaption{opacity:1}
+.tile.hide{display:none}
+
+/* systems */
+.sys{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;margin-bottom:56px}
+.sys:nth-child(even) .shot{order:2}
+.shot{border-radius:var(--r);overflow:hidden;border:1px solid #dfe5ef;box-shadow:0 18px 40px rgba(15,23,42,.12);cursor:zoom-in;background:#fff}
+.shot .bar{display:flex;gap:6px;padding:9px 12px;background:#eef1f6;border-bottom:1px solid #dfe5ef}
+.shot .bar i{width:10px;height:10px;border-radius:50%;background:#cbd3e0}
+.sys h3{font-size:1.35rem;margin-bottom:8px}
+.sys p{color:var(--ink2);margin-bottom:14px}
+.sys ul{padding-left:18px;color:var(--ink2);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.8rem;padding:4px 11px;border-radius:99px;background:#e8f8f4;color:#0f7a66;font-weight:600}
+
+/* skills */
+.skills{background:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid #e3e8f1;border-radius:var(--r);padding:24px;background:var(--light);transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.ico{width:44px;height:44px;border-radius:11px;background:var(--bg);color:var(--accent);display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:22px;height:22px}
+.card h3{font-size:1.04rem;margin-bottom:6px}
+.card p{color:var(--ink2);font-size:.92rem}
+
+/* creds */
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{background:#fff;border:1px solid #e3e8f1;border-radius:var(--r);padding:28px}
+.box h3{margin-bottom:16px;font-size:1.1rem}
+.item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #eef1f6}
+.item:last-child{border:0}
+.dot{flex:none;width:36px;height:36px;border-radius:9px;background:#e8f8f4;color:#0f7a66;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.item b{display:block;font-size:.97rem}
+.item span{color:var(--ink2);font-size:.88rem}
+
+/* contact */
+.contact{background:var(--bg);color:var(--text);text-align:center}
+.contact .sub{color:var(--muted);margin:0 auto 34px}
+.cgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px;max-width:860px;margin:0 auto 34px}
+.citem{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:.2s}
+.citem:hover{border-color:var(--accent)}
+.citem small{display:block;color:var(--muted);font-size:.8rem;margin-bottom:4px}
+.citem b{font-size:.97rem;word-break:break-word}
+footer{background:#070c17;color:#64708a;text-align:center;padding:22px;font-size:.85rem}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(3,6,12,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:30px}
+.lb.open{display:flex}
+.lb img{max-height:84vh;max-width:92vw;border-radius:10px}
+.lb p{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#cfd7e6;font-size:.95rem}
+.lb button{position:absolute;background:rgba(255,255,255,.08);border:0;color:#fff;width:46px;height:46px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.18)}
+.lb .x{top:18px;right:18px}.lb .prev{left:18px}.lb .next{right:18px}
+
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pill{font-size:.84rem;background:var(--light);border:1px solid #e3e8f1;border-radius:10px;padding:7px 11px;color:var(--ink)}
+.pill em{font-style:normal;color:#0f7a66;font-weight:600;margin-left:6px;font-size:.78rem}
+.dot.gold{background:#fff4dc;font-size:1rem}
+.note{color:var(--ink2);font-size:.86rem;margin-top:12px}
+.more-wrap{text-align:center;margin-top:26px}
+button.btn{background:transparent;font:inherit;font-weight:600;cursor:pointer}
+.tile.extra{display:none}
+.show-all .tile.extra{display:block}
+.show-all .tile.extra.hide{display:none}
+.vid-title{color:#fff;font-size:1.3rem;margin:56px 0 18px}
+.vids{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
+@media(max-width:900px){.vids{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.vids{grid-template-columns:1fr 1fr}}
+.social{display:flex;gap:12px;margin-top:22px}
+.social a{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);transition:.2s}
+.social a:hover{color:var(--accent);border-color:var(--accent)}
+.social svg{width:19px;height:19px}
+.cgrid.two{grid-template-columns:1fr 1fr;max-width:580px;margin-top:-18px}
+.citem.soc{display:flex;align-items:center;gap:14px;text-align:left}
+.sico{flex:none;width:42px;height:42px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.sico svg{width:20px;height:20px}
+.sico.li{background:#0a66c2}.sico.fb{background:#1877f2}
+@media(max-width:640px){.cgrid.two{grid-template-columns:1fr}}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .hero .wrap,.about-grid,.sys,.creds{grid-template-columns:1fr}
+  .sys:nth-child(even) .shot{order:0}
+  .photo-card{order:-1}
+  .photo-card .ring{width:220px;height:220px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:640px){
+  .links{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{padding:14px 22px;border-top:1px solid var(--line)}
+  .menu-btn{display:block}
+  .hero{padding:56px 0 64px}
+  .grid{grid-template-columns:1fr 1fr}
+  .cards,.cgrid{grid-template-columns:1fr}
+  .badge{display:none}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Romeo<span>.</span>Sarmiento</a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+    <div class="links" onclick="this.classList.remove('open')">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Field Work</a>
+      <a href="#systems">Systems</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="tag"><i></i>Open to IT &amp; network opportunities</div>
+      <h1>Romeo G. Sarmiento</h1>
+      <div class="role">IT Engineer · Network &amp; Systems Technician</div>
+      <p class="lead">I install, terminate and test the fiber, LAN, CCTV and telephone systems that keep hotels, offices and resorts running, and I build the tools that help IT teams track their equipment.</p>
+      <div class="cta">
+        <a class="btn primary" href="resume.pdf" download>&#8681; Download Resume</a>
+        <a class="btn ghost" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/romeo-sarmiento-533332207" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.facebook.com/romeo.sarmiento.739" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></a>
+        <a href="mailto:sarmientoromeo748@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="ring"><img src="profile.jpg" alt="Romeo G. Sarmiento"></div>
+      <div class="badge b2"><b>NC II</b>Computer Systems Servicing</div>
+      <div class="badge b1"><b>BSIT</b>Pampanga State U · 2025</div>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>2024</b><span>Hands-on in the field since</span></div>
+    <div class="stat"><b>5</b><span>Hotel &amp; resort properties supported</span></div>
+    <div class="stat"><b>214</b><span>Tools tracked by my inventory system</span></div>
+    <div class="stat"><b>15+</b><span>Cisco &amp; Microsoft credentials earned</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <div class="eyebrow">About me</div>
+      <h2>Hands-on IT, from the rack to the user's desk</h2>
+      <p>I'm an IT graduate who enjoys the practical side of the job: opening up a unit, finding the fault and getting people back to work. I've been fixing PCs since earning my Computer Systems Servicing NC II, and since 2024 I've worked in IT support, networking and CCTV installation.</p>
+      <p>Today I'm an IT Engineer for a hotel, casino and resort group in Clark Freeport Zone, where I handle fiber optic, LAN and telephone infrastructure across five properties. I also build web-based inventory systems, using AI-assisted development, so our team always knows where every tool is.</p>
+      <p>I'm not afraid to get my hands dirty, whether that means climbing a ladder, pulling cable under a raised floor or splicing fiber on site.</p>
+    </div>
+    <div class="facts rv">
+      <div><span>Based in</span><b>Magalang, Pampanga, PH</b></div>
+      <div><span>Current role</span><b>IT Engineer</b></div>
+      <div><span>Focus</span><b>Fiber · LAN · CCTV · Support</b></div>
+      <div><span>Education</span><b>BSIT, Pampanga State University</b></div>
+      <div><span>Languages</span><b>English, Tagalog, Kapampangan</b></div>
+      <div><span>Email</span><b>sarmientoromeo748@gmail.com</b></div>
+      <div><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/romeo-sarmiento-533332207" target="_blank" rel="noopener" style="color:#0f7a66">View profile &#8599;</a></b></div>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <h2>Where I've worked</h2>
+    <p class="sub">From school IT help desk to enterprise hotel infrastructure.</p>
+    <div class="timeline">
+      <div class="job rv">
+        <div class="job-head"><h3>IT Engineer</h3><span class="when">Mar 2026 – Present</span></div>
+        <div class="org">BB International Leisure and Resort Development Corp. · Clark Freeport Zone, Pampanga</div>
+        <ul>
+          <li>Support IT infrastructure for Midori Hotel, Midori Casino, Midori Annex, Aqua Planet and Sun Moon Pavilion.</li>
+          <li>Install, terminate and test fiber optic and LAN cabling; trace and fix connection faults.</li>
+          <li>Install and maintain the local telephone system, including lines, handsets and extensions.</li>
+          <li>Built asset and equipment inventory systems with AI-assisted development to track tools and supplies.</li>
+        </ul>
+      </div>
+      <div class="job rv">
+        <div class="job-head"><h3>IT Personnel</h3><span class="when">Sep 2025 – Feb 2026</span></div>
+        <div class="org">VCO Law and Accounting Office</div>
+        <ul>
+          <li>Go-to person for hardware, software and printer problems across the office.</li>
+          <li>Set up network cameras, switches and gateway devices, and ran structured cabling.</li>
+          <li>Kept a technical log of every fix and ran routine network checks to catch problems early.</li>
+        </ul>
+      </div>
+      <div class="job rv">
+        <div class="job-head"><h3>CCTV Installer</h3><span class="when">2024 – Present</span></div>
+        <div class="org">Project-based / Part-time</div>
+        <ul>
+          <li>Install, configure and test CCTV systems (DVR/NVR, network) and fix cabling and feed faults on site.</li>
+        </ul>
+      </div>
+      <div class="job rv">
+        <div class="job-head"><h3>Technical &amp; Network Support Intern</h3><span class="when">Feb – May 2025</span></div>
+        <div class="org">Westfield International School</div>
+        <ul>
+          <li>Fixed hardware and software problems on school computers for teachers, staff and students.</li>
+          <li>Logged and sorted support tickets and helped maintain the campus network.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Field work</div>
+    <h2 style="color:#fff">Photos from the job</h2>
+    <p class="sub">Real installs and tests I've worked on, 98 photos in all. Tap any photo to view it larger.</p>
+    <div class="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="fiber">Fiber Optics</button>
+      <button data-f="racks">Racks &amp; Cabling</button>
+      <button data-f="cctv">CCTV</button>
+      <button data-f="dc">Data Center</button>
+      <button data-f="wireless">Wireless</button>
+      <button data-f="site">On Site</button>
+    </div>
+    <div class="grid" id="grid">
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34226.jpg" alt="Optical power reading with an EXFO meter"><figcaption>Optical power reading with an EXFO meter</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34228.jpg" alt="Fiber loss test at 1310 nm"><figcaption>Fiber loss test at 1310 nm</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34278.jpg" alt="Fiber splice tray with organized pigtails"><figcaption>Fiber splice tray with organized pigtails</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34279.jpg" alt="Completed fiber splice enclosure"><figcaption>Completed fiber splice enclosure</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34293.jpg" alt="SC fiber connector termination"><figcaption>SC fiber connector termination</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34298.jpg" alt="Checking fiber with a visual fault locator"><figcaption>Checking fiber with a visual fault locator</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-95021.jpg" alt="Fiber splicing on site"><figcaption>Fiber splicing on site</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-95159.jpg" alt="Field splicing with the team"><figcaption>Field splicing with the team</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-30052.jpg" alt="Patching fiber in the rack"><figcaption>Patching fiber in the rack</figcaption></figure>
+      <figure class="tile" data-cat="fiber"><img loading="lazy" src="fiber-34233.jpg" alt="Fiber and copper patching in a cabinet"><figcaption>Fiber and copper patching in a cabinet</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-s-13107202.jpg" alt="Rack build with patch panels and switches"><figcaption>Rack build with patch panels and switches</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-s-19177476.jpg" alt="Labelled patch panels"><figcaption>Labelled patch panels</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-34268.jpg" alt="Switch stack with dressed patch cords"><figcaption>Switch stack with dressed patch cords</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-34270.jpg" alt="Network rack with fiber patching"><figcaption>Network rack with fiber patching</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-34272.jpg" alt="Tracing ports in a network rack"><figcaption>Tracing ports in a network rack</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-34263.jpg" alt="Cable certification with a Fluke tester"><figcaption>Cable certification with a Fluke tester</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-34255.jpg" alt="Fluke DSX wiremap test: PASS"><figcaption>Fluke DSX wiremap test: PASS</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-34234.jpg" alt="Rack power and cable termination"><figcaption>Rack power and cable termination</figcaption></figure>
+      <figure class="tile" data-cat="racks"><img loading="lazy" src="racks-203456.jpg" alt="Re-cabling a network rack"><figcaption>Re-cabling a network rack</figcaption></figure>
+      <figure class="tile" data-cat="dc"><img loading="lazy" src="dc-34240.jpg" alt="Data center aisle"><figcaption>Data center aisle</figcaption></figure>
+      <figure class="tile" data-cat="dc"><img loading="lazy" src="dc-34236.jpg" alt="Thermal check on server racks"><figcaption>Thermal check on server racks</figcaption></figure>
+      <figure class="tile" data-cat="dc"><img loading="lazy" src="dc-34243.jpg" alt="Data center inspection"><figcaption>Data center inspection</figcaption></figure>
+      <figure class="tile" data-cat="cctv"><img loading="lazy" src="cctv-34287.jpg" alt="Outdoor bullet camera install"><figcaption>Outdoor bullet camera install</figcaption></figure>
+      <figure class="tile" data-cat="cctv"><img loading="lazy" src="cctv-34289.jpg" alt="Dome camera with junction box"><figcaption>Dome camera with junction box</figcaption></figure>
+      <figure class="tile" data-cat="cctv"><img loading="lazy" src="cctv-34291.jpg" alt="Dome camera mount"><figcaption>Dome camera mount</figcaption></figure>
+      <figure class="tile" data-cat="cctv"><img loading="lazy" src="cctv-34302.jpg" alt="Outdoor dome camera"><figcaption>Outdoor dome camera</figcaption></figure>
+      <figure class="tile" data-cat="cctv"><img loading="lazy" src="cctv-34284.jpg" alt="PoE switch and NVR setup"><figcaption>PoE switch and NVR setup</figcaption></figure>
+      <figure class="tile" data-cat="cctv"><img loading="lazy" src="cctv-34306.jpg" alt="Laying outdoor cable runs"><figcaption>Laying outdoor cable runs</figcaption></figure>
+      <figure class="tile" data-cat="wireless"><img loading="lazy" src="wireless-34249.jpg" alt="Point-to-point wireless link"><figcaption>Point-to-point wireless link</figcaption></figure>
+      <figure class="tile" data-cat="wireless"><img loading="lazy" src="wireless-34250.jpg" alt="Rooftop antenna alignment"><figcaption>Rooftop antenna alignment</figcaption></figure>
+      <figure class="tile" data-cat="site"><img loading="lazy" src="site-image.jpg" alt="Telephone and data outlet termination"><figcaption>Telephone and data outlet termination</figcaption></figure>
+      <figure class="tile" data-cat="site"><img loading="lazy" src="site-385.jpg" alt="Pulling cable through the ceiling"><figcaption>Pulling cable through the ceiling</figcaption></figure>
+      <figure class="tile" data-cat="site"><img loading="lazy" src="site-240823.jpg" alt="Overhead cabling work"><figcaption>Overhead cabling work</figcaption></figure>
+      <figure class="tile" data-cat="site"><img loading="lazy" src="site-34251.jpg" alt="Cable pulls for an office fit-out"><figcaption>Cable pulls for an office fit-out</figcaption></figure>
+      <figure class="tile" data-cat="site"><img loading="lazy" src="site-34252.jpg" alt="Vertical cable run"><figcaption>Vertical cable run</figcaption></figure>
+      <figure class="tile" data-cat="site"><img loading="lazy" src="site-34256.jpg" alt="Floor-level cable installation"><figcaption>Floor-level cable installation</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34219.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34220.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34221.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34222.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34223.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34224.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34225.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34227.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-95158.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34280.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="fiber"><img loading="lazy" src="fiber-34297.jpg" alt="Fiber optic installation and testing"><figcaption>Fiber optic installation and testing</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34261.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-237759.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-30113.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34232.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34245.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34246.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34247.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34260.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34262.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34264.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34265.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34267.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34269.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34271.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34273.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34275.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34276.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34277.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34282.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="racks"><img loading="lazy" src="racks-34283.jpg" alt="Network rack and structured cabling"><figcaption>Network rack and structured cabling</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34235.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34237.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34238.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34239.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34241.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34242.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="dc"><img loading="lazy" src="dc-34281.jpg" alt="Data center work"><figcaption>Data center work</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34304.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34285.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34286.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34288.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34290.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34300.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34301.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34303.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34305.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34307.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34308.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34299.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34292.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34294.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34295.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="cctv"><img loading="lazy" src="cctv-34296.jpg" alt="CCTV installation"><figcaption>CCTV installation</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-117.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34215.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34231.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34257.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34258.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34259.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34266.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+      <figure class="tile extra" data-cat="site"><img loading="lazy" src="site-34274.jpg" alt="On-site installation work"><figcaption>On-site installation work</figcaption></figure>
+    </div>
+    <div class="more-wrap"><button class="btn ghost" id="more">Show all photos</button></div>
+    <h3 class="vid-title">Videos from the field</h3>
+    <div class="vids">
+      <video controls preload="none" playsinline poster="video-1.jpg"><source src="video-1.mp4" type="video/mp4"></video>
+      <video controls preload="none" playsinline poster="video-2.jpg"><source src="video-2.mp4" type="video/mp4"></video>
+      <video controls preload="none" playsinline poster="video-3.jpg"><source src="video-3.mp4" type="video/mp4"></video>
+      <video controls preload="none" playsinline poster="video-4.jpg"><source src="video-4.mp4" type="video/mp4"></video>
+      <video controls preload="none" playsinline poster="video-5.jpg"><source src="video-5.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</section>
+
+<section id="systems">
+  <div class="wrap">
+    <div class="eyebrow">Systems I've built</div>
+    <h2>Tools I made for my IT team</h2>
+    <p class="sub">Web apps I developed with AI-assisted programming to replace paper checklists and spreadsheets for tracking our ELV equipment.</p>
+
+    <div class="sys rv">
+      <div class="shot" data-src="sys_oeassets.jpg" data-cap="OE Assets: ELV equipment check dashboard"><div class="bar"><i></i><i></i><i></i></div><img src="sys_oeassets.jpg" alt="OE Assets ELV Check dashboard"></div>
+      <div>
+        <h3>OE Assets: ELV Equipment Check</h3>
+        <p>A department asset system that tracks every tool the IT team owns, who is responsible for it, and whether it has been checked.</p>
+        <ul>
+          <li>Tracks 214 tools, including Fluke DSX-5000, EXFO and Sumitomo splicer kits</li>
+          <li>Photo and sticker progress per equipment group</li>
+          <li>Check tasks, scan logs, repair and lending status</li>
+          <li>Printable asset stickers for each item</li>
+        </ul>
+        <div class="chips"><span class="chip">Web app</span><span class="chip">Asset tracking</span><span class="chip">AI-assisted development</span></div>
+      </div>
+    </div>
+
+    <div class="sys rv">
+      <div class="shot" data-src="sys_elv.jpg" data-cap="ELV Inventory: daily check dashboard"><div class="bar"><i></i><i></i><i></i></div><img src="sys_elv.jpg" alt="ELV Inventory daily dashboard"></div>
+      <div>
+        <h3>ELV Inventory: Daily Check Dashboard</h3>
+        <p>A scanner-based daily check system that shows at a glance which equipment has been checked today and which still needs attention.</p>
+        <ul>
+          <li>Progress by area (Tools, Fluke DSX-5000, EXFO, Sumitomo Splicer)</li>
+          <li>Scanner station and phone view for quick checks</li>
+          <li>Recent scans, scan history and area warnings</li>
+          <li>Users with PIN sign-in and dark mode</li>
+        </ul>
+        <div class="chips"><span class="chip">Web app</span><span class="chip">Barcode / QR scanning</span><span class="chip">Dashboards</span></div>
+      </div>
+    </div>
+
+    <div class="sys rv">
+      <div class="shot" data-src="sys_login.jpg" data-cap="Asset Inventory: secure PIN sign-in"><div class="bar"><i></i><i></i><i></i></div><img src="sys_login.jpg" alt="Asset Inventory sign-in screen"></div>
+      <div>
+        <h3>Asset Inventory: Secure Sign-in</h3>
+        <p>Staff sign in with a username and PIN and stay signed in on their phone for 30 days, so checking equipment on the floor takes only seconds.</p>
+        <div class="chips"><span class="chip">User access</span><span class="chip">Mobile-friendly</span><span class="chip">Light / dark mode</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2>What I can do</h2>
+    <p class="sub">Practical skills I use every day in the field and at the help desk.</p>
+    <div class="cards">
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg></div><h3>Fiber Optics</h3><p>Termination, splicing, power and loss testing with EXFO meters, fault tracing.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg></div><h3>Networking</h3><p>LAN cabling and certification (Fluke DSX), switches, routers, Wi-Fi and point-to-point links.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h13l5 4-5 4H3z"/><path d="M7 15v4"/></svg></div><h3>CCTV Systems</h3><p>Camera mounting, DVR/NVR setup, PoE, cabling and feed troubleshooting.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Telephone Systems</h3><p>Local telephone lines, handsets and extensions, installation and maintenance.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>PC &amp; Laptop Repair</h3><p>Diagnosis, disassembly, part replacement, upgrades, OS install and reimaging.</p></div>
+      <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg></div><h3>Support &amp; Security</h3><p>Windows, Microsoft 365, printers, ticketing, patching, antivirus and user access.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="eyebrow">Credentials</div>
+    <h2>Education &amp; certifications</h2>
+    <p class="sub">Formal education plus ongoing training through Cisco Networking Academy and Microsoft Learn.</p>
+    <div class="creds">
+      <div class="box rv">
+        <h3>Education &amp; Training</h3>
+        <div class="item"><div class="dot">BS</div><div><b>BS Information Technology</b><span>Pampanga State University (formerly DHVSU) · 2021 – 2025</span></div></div>
+        <div class="item"><div class="dot">NC</div><div><b>Computer Systems Servicing NC II</b><span>Masantol Senior High School · Jan 2020</span></div></div>
+        <h3 style="margin-top:26px">Microsoft Learn</h3>
+        <div class="item"><div class="dot gold">&#127942;</div><div><b>Trophy: Explore the business value of generative AI solutions</b><span>Learning path · all module assessments passed · May 2026</span></div></div>
+        <div class="pills">
+          <span class="pill">Explore and analyze data with Python <em>Sep 2026</em></span>
+          <span class="pill">Introduction to machine learning concepts <em>May 2026</em></span>
+          <span class="pill">Describe cloud computing <em>May 2026</em></span>
+          <span class="pill">Use AI for everyday tasks <em>May 2026</em></span>
+          <span class="pill">Build effective generative AI solutions in your organization <em>May 2026</em></span>
+          <span class="pill">Understand the foundations of generative AI for business leaders <em>May 2026</em></span>
+          <span class="pill">Embark on your AI journey with free AI tools from Microsoft Education <em>May 2026</em></span>
+        </div>
+        <p class="note">Level 4 on Microsoft Learn · 7 badges · 1 trophy</p>
+      </div>
+      <div class="box rv">
+        <h3>Cisco Networking Academy</h3>
+        <p class="note" style="margin:-8px 0 6px">Courses completed with badge &amp; certificate</p>
+        <div class="item"><div class="dot">C</div><div><b>Prompt Like an Engineer</b><span>Badge + Certificate · Oct 2026</span></div></div>
+        <div class="item"><div class="dot">C</div><div><b>IT Customer Support Basics</b><span>Badge + Certificate · Jun 2026</span></div></div>
+        <div class="item"><div class="dot">C</div><div><b>AI Fundamentals with IBM SkillsBuild</b><span>Badge + Certificate · May 2026</span></div></div>
+        <div class="item"><div class="dot">C</div><div><b>Networking Basics</b><span>Badge + Certificate · Apr 2026</span></div></div>
+        <div class="item"><div class="dot">C</div><div><b>Introduction to Modern AI</b><span>Badge + Certificate · Mar 2026</span></div></div>
+        <h3 style="margin-top:22px;font-size:1rem">Module achievements</h3>
+        <div class="pills">
+          <span class="pill">Hierarchical Design and Number Systems <em>Oct 2026</em></span>
+          <span class="pill">Networking Protocols Basics <em>Apr 2026</em></span>
+          <span class="pill">Network Communications Basics <em>Apr 2026</em></span>
+          <span class="pill">Internet Protocol Basics <em>Apr 2026</em></span>
+          <span class="pill">Network Access Basics <em>Mar 2026</em></span>
+          <span class="pill">Network Basics <em>Mar 2026</em></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2 style="color:#fff">Let's work together</h2>
+    <p class="sub">Need someone for IT support, network cabling, fiber or CCTV work? Send me a message.</p>
+    <div class="cgrid">
+      <a class="citem" href="mailto:sarmientoromeo748@gmail.com"><small>Email</small><b>sarmientoromeo748@gmail.com</b></a>
+      <a class="citem" href="tel:+639971014297"><small>Phone</small><b>+63 997 101 4297</b></a>
+      <a class="citem" href="tel:+639637161295"><small>Alternate</small><b>+63 963 716 1295</b></a>
+    </div>
+    <div class="cgrid two">
+      <a class="citem soc" href="https://www.linkedin.com/in/romeo-sarmiento-533332207" target="_blank" rel="noopener"><span class="sico li"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span><span><small>LinkedIn</small><b>romeo-sarmiento</b></span></a>
+      <a class="citem soc" href="https://www.facebook.com/romeo.sarmiento.739" target="_blank" rel="noopener"><span class="sico fb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></span><span><small>Facebook</small><b>romeo.sarmiento.739</b></span></a>
+    </div>
+    <a class="btn primary" href="resume.pdf" download>&#8681; Download my Resume</a>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Romeo G. Sarmiento · Magalang, Pampanga, Philippines</footer>
+
+<div class="lb" id="lb">
+  <button class="x" aria-label="Close">&times;</button>
+  <button class="prev" aria-label="Previous">&#8249;</button>
+  <img alt="">
+  <button class="next" aria-label="Next">&#8250;</button>
+  <p></p>
+</div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// filters
+const btns=document.querySelectorAll('.filters button'),tiles=[...document.querySelectorAll('.tile')];
+const grid=document.getElementById('grid'),more=document.getElementById('more');
+btns.forEach(b=>b.onclick=()=>{btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;tiles.forEach(t=>t.classList.toggle('hide',f!=='all'&&t.dataset.cat!==f));if(f!=='all'){grid.classList.add('show-all');more.parentElement.style.display='none';}else{more.parentElement.style.display=grid.classList.contains('full')?'none':'';if(!grid.classList.contains('full'))grid.classList.remove('show-all');}});
+more.onclick=()=>{grid.classList.add('show-all','full');more.parentElement.style.display='none';};
+// lightbox
+const lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('p');let list=[],idx=0;
+function show(){lbImg.src=list[idx].src;lbCap.textContent=list[idx].cap;}
+function open(items,i){list=items;idx=i;show();lb.querySelectorAll('.prev,.next').forEach(b=>b.style.display=list.length>1?'':'none');lb.classList.add('open');}
+tiles.forEach(t=>t.onclick=()=>{const vis=tiles.filter(x=>x.offsetParent!==null).map(x=>({src:x.querySelector('img').src,cap:x.querySelector('figcaption').textContent}));open(vis,vis.findIndex(v=>v.src===t.querySelector('img').src));});
+document.querySelectorAll('.shot').forEach(s=>s.onclick=()=>open([{src:s.dataset.src,cap:s.dataset.cap}],0));
+lb.querySelector('.x').onclick=()=>lb.classList.remove('open');
+lb.querySelector('.prev').onclick=e=>{e.stopPropagation();idx=(idx-1+list.length)%list.length;show();};
+lb.querySelector('.next').onclick=e=>{e.stopPropagation();idx=(idx+1)%list.length;show();};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open');};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowRight')lb.querySelector('.next').click();if(e.key==='ArrowLeft')lb.querySelector('.prev').click();});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
